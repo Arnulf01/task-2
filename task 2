@@ -1,0 +1,33 @@
+#include <iostream>
+
+using namespace std;
+
+int main() {
+	setlocale(LC_ALL, "RU");
+	cout << "выберете врямя года " << endl << "зима[1]" << endl << "весна[2]" << endl << "лето[3]" << endl << "осень[4]" << endl;
+
+	int n;
+	cin >> n;
+
+	if (n == 1) {
+		cout << "холодное время года ";
+	}
+
+	else if (n == 2) {
+		cout << "цветушее время года ";
+	}
+
+	else if (n == 3) {
+		cout << "теплое время года ";
+	}
+
+	else if (n == 4) {
+
+		cout << "скоро новый год ";
+	}
+	else
+		cout << "такого вреени года нет";
+	
+
+	return 0;
+} 
